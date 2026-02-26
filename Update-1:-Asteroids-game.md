@@ -1,0 +1,5 @@
+Progress Entry
+
+So far the Asteroids game is complete. the player ship is rendered and it is able to rotate with the A and D keys on the keyboard. it shoots a projectile when the user presses the spacebar in the direction it is facing. The Asteroids spawn in at random at and move in random directions, they split into smaller asteroids when the user shoots and hits the asteroid, the asteroids wrap around to the other side of the canvas when they reach the edges. the player can be destroyed when they are hit by an asteroid. in other words the game is complete.
+
+The next steps are to now finish the rest of the html docs adding the game over screen and a leaderboard. as well as connecting the player death to the game over screen. after that the database needs to be set up to store any score submissions and display them in the leaderboards screen.
