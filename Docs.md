@@ -22,5 +22,6 @@ Back to Menu button: Returns to the main page when pressed.
 
 
 ER Diagram
-<img width="360" height="270" alt="Asteroids Database ER diagram" src="https://github.com/user-attachments/assets/5e39ec7c-deed-4aaf-b893-a443fbff2fa6" />
+![er-diagram](https://github.com/user-attachments/assets/5e39ec7c-deed-4aaf-b893-a443fbff2fa6)
+
 
