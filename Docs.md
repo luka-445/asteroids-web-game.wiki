@@ -20,3 +20,6 @@ Displays the leaderboard with the top scores retrieved from the database. Only t
 Back to Menu button: Returns to the main page when pressed.
 ![leaderboard](https://github.com/user-attachments/assets/c13e2a5a-d056-4ed5-afa5-de59079c4be1)
 
+
+ER Diagram
+
