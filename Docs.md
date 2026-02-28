@@ -22,4 +22,5 @@ Back to Menu button: Returns to the main page when pressed.
 
 
 ER Diagram
-C:\coding\Laurier courses\cp476\asteroids-web-game\docs\ER diagram\Asteroids Database ER diagram.png
+<img width="360" height="270" alt="Asteroids Database ER diagram" src="https://github.com/user-attachments/assets/5e39ec7c-deed-4aaf-b893-a443fbff2fa6" />
+
